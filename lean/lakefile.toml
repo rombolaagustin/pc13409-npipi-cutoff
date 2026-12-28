@@ -1,0 +1,11 @@
+name = "pc13409"
+defaultTargets = ["PC13409"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "PC13409"
+roots = ["Kinematics", "Main"]
