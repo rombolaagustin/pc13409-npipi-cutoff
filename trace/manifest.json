@@ -1,0 +1,48 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-13409",
+  "models": [
+    "Claude Opus 5.6; Claude Sonnet 5.6 (review agents)"
+  ],
+  "harness": "Claude Code",
+  "started": "2026-12-28T04:19:15Z",
+  "ended": "2026-12-28T11:17:08Z",
+  "events": 464,
+  "events_with_time": 464,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "client configuration and metadata events (system prompt, tool lists, reminders, request records)",
+    "automatic context summaries, which repeat earlier events",
+    "private project notes, repository, process and directory lists and session links, marked [removed: ...] in place",
+    "image data, text of third-party papers beyond the first 1200 characters of each reading, and the middle of tool outputs longer than 6000 characters",
+    "the end of the session after the submission, about other problems"
+  ],
+  "removed": {
+    "home directory": 678,
+    "email": 59
+  },
+  "sources": [
+    {
+      "file": "57768b68-0d28-47af-be04-8ca743306380.jsonl",
+      "sha256": "cfa33232c6fb3001cf0a2053d57428308c98bffb405b245b7c55c8f42a478d36",
+      "records": 1422
+    },
+    {
+      "file": "agent-ae795905e808e3f73.jsonl",
+      "sha256": "6fb8fc33c16dd591375f0cf7f6c09e5253221f3bd6724c454779a90c6147e6b5",
+      "records": 63
+    },
+    {
+      "file": "agent-a4fa124838f50a854.jsonl",
+      "sha256": "733be576295bbf814d43af0d63cae3c826f12a2178c013e754fe3b0b88339c2c",
+      "records": 145
+    },
+    {
+      "file": "agent-ab6f8dd5838bd4fbd.jsonl",
+      "sha256": "a8de9fbdf74bb3a1b146039a59404c151367fbb7ca4bcb68ee7e6386b48f9c66",
+      "records": 85
+    }
+  ]
+}
